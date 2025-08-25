@@ -1,0 +1,74 @@
+
+#principal{
+    font-family:Verdana, Geneva, Tahoma, sans-serif
+    margin: 0;
+}
+
+body{
+    background-color:white;
+}
+
+nav, section, footer{
+    text-align: center;
+    background-color: white;
+
+}
+#logotipo{
+    background-color: rgb(247, 242, 247);
+    text-align: center;
+}
+#logotipo img{
+    width: 150px;
+    height: 150px;
+
+}
+#menu{
+background-color: rgb(247, 242, 247);
+}
+#menu ul{
+    list-style: none;
+}
+#menu ul li{
+    display: inline;
+    padding: 10px;
+
+}
+#menu ul li a{
+    text-decoration: none;
+    color:rgba(204, 81, 143, 0.747);
+
+}
+#img_loja img{
+    width: 600px;
+    height:400px;
+}
+#rodape{
+   color: rosybrown;
+background-color: rgb(247, 242, 247);
+}
+.rodape2{
+    padding-right: 100px;
+    text-align: center;
+    display: inline-block;
+background-color: rgb(247, 242, 247);
+    
+
+}
+
+.rodape2 img{
+    
+    width: 50px;
+    height: 50px;
+}
+
+
+.conteudo2 img {
+    width: 220px;
+    height: 220px;
+}
+
+.conteudo2{
+
+display: inline-block;
+padding: 10px ;
+}

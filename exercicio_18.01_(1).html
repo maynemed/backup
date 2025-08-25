@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+
+<script>
+
+let nota1 = Number (prompt ("Digite a 1ª nota:"));
+
+let nota2 = Number (prompt ("Digite a 2ª nota:"));
+
+let nota_final = (nota1 + nota2) / 2
+
+if (nota_final >=7) {
+    alert ("Aluno Aprovado direto! = " + nota_final);
+}
+else if (nota_final<4) {
+   alert ("Aluno Reprovado! =" +nota_final);
+}
+else { 
+    alert ("Aluno em Recuperação! = " +nota_final);
+    let recup = Number (prompt ("Digite sua nota de recuperação:"));
+    if (recup<5) { 
+    alert ("Reprovado na recuperação!");
+    }
+else {
+    alert ("Aprovado na recuperação!");
+}
+
+}
+
+
+
+
+</script>
+
+
+
+
+</body>
+</html>

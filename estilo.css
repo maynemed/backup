@@ -1,0 +1,142 @@
+#navbarNavDropdown {
+color: rosybrown;
+background-color: rgb(247, 242, 247);
+
+}
+
+.menu {
+    background-color: rgb(247, 242, 247);
+}
+
+#logo{
+    background-color: rgb(247, 242, 247);
+    text-align: center;
+}
+
+.logo img{
+    background-color: rgb(247, 242, 247);
+    width: 120px;
+    height: 120px;
+
+}
+
+.img_slides img{
+    
+    height: 650px;
+}
+
+.imgcard {
+    padding: 20px;
+    text-align: center;
+    width: 280px;
+}
+
+.imgcard img{
+    width: auto;
+    height: 200px;
+}
+
+.docinho {
+    padding: 20px;
+    text-align: center;
+    width: 280px;
+}
+
+.docinho img{
+    width: auto;
+    height: 200px;
+}
+
+
+.trufa {
+    padding: 20px;
+    text-align: center;
+    width: 280px;
+}
+
+.trufa img{
+    width: auto;
+    height: 200px;
+}
+
+
+
+.salgados {
+    padding: 20px;
+    text-align: center;
+    width: 280px;
+}
+
+.salgados img{
+    width: auto;
+    height: 200px;
+}
+
+.salgadin {
+    padding: 20px;
+    text-align: center;
+    width: 280px;
+}
+
+.salgadin img{
+    width: auto;
+    height: 200px;
+}
+
+.tortinha {
+    padding: 20px;
+    text-align: center;
+    width: 280px;
+}
+
+.tortinha img{
+    width: auto;
+    height: 200px;
+}
+
+.tortaebolo {
+    padding: 20px;
+    text-align: center;
+    width: 280px;
+}
+
+.tortaebolo img{
+    width: auto;
+    height: 200px;
+}
+
+
+.loja {
+    padding: 20px;
+    text-align: center;
+    width: 1000px;
+}
+
+
+.loja img{
+    padding: 20px;
+    text-align: center;
+
+}
+
+
+
+#rodape{
+    color: rosybrown;
+ background-color: rgb(247, 242, 247);
+ }
+
+ .rodape2{
+    padding-right: 100px;
+    text-align:center;
+background-color: rgb(247, 242, 247);
+
+}
+ 
+ .rodape2 img{
+     
+     width: 30px;
+     height: 30px;
+ }
+
+
